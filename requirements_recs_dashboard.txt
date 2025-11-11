@@ -1,0 +1,8 @@
+streamlit==1.39.0
+pyngrok==6.0.0
+implicit==0.7.2
+scipy==1.11.4
+scikit-learn
+pandas
+numpy
+matplotlib
